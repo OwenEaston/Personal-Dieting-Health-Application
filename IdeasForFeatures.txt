@@ -1,0 +1,19 @@
+1)Our goal is not just to create a product, but also to build a full-fledged company (consisting of us) with all the expenses, etc. So we can add some imaginary partners who provide healthy food delivery services and include links to them on the website (they don’t have to be functional, just for appearance).
+
+2)Email notifications (something like Duolingo does when you haven’t logged in for a while).
+
+3)We could add a game — the user is shown a product (a vegetable, fruit, etc.), and the task is to guess how many calories it has.
+
+4)Compete with friends! Add the ability to add friends and track each other’s progress.
+
+5)Cheat meal — remind the user once a week that they can have one meal of anything they want (just one meal, not all three).
+
+6)Ability to track your children’s nutrition.
+
+7)If we have a full mobile app, we could also add a step counter.
+
+8)We could also add a feature to help users get rid of bad habits. For example, if someone smokes 10–15 cigarettes a day, the app could give advice on how to quit and send reminders to gradually reduce the number of cigarettes each day.
+
+9)It would be cool to have our own mascot. Duolingo has an owl — we could have something like an avocado, etc. It could appear randomly on the screen from time to time.
+
+10)Add a “calorie burn” feature — for example, if you decide to eat a chocolate bar, you can log it in the app, and it will show how many calories you need to burn to maintain your weight, along with an approximate number of steps required.
